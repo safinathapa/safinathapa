@@ -13,11 +13,18 @@ I'm a Computer Science student at Florida International University (Honors Colle
 **Tools:** Git, GitHub, FastAPI, MySQL, Xcode, Jupyter Notebook, pandas, NumPy, scikit-learn
 **Cloud & Data:** Microsoft Azure, Azure SQL, Power BI, Power Automate
 
+
 ## Featured Projects
-- **[AI Search Lab](https://github.com/nganhavu237/AI_Search_Lab_Final)** *(team project)* — Implemented A*, BFS, and Dijkstra's algorithms to solve the 8-puzzle problem, with interactive puzzle-solving and algorithm comparison
-- **[ChefMate Recipe App](https://github.com/safinathapa/recipe-app-ios)** — iOS recipe app in Swift/UIKit with browsing, filtering, and favorites, built on structured local data models
-- **[TaskList](https://github.com/safinathapa/ios101-project7)** — Task management app in Swift with local persistence via UserDefaults + Codable, calendar view, and animated task completion states
-- **[Wordle iOS App](https://github.com/safinathapa/ios101-project2-wordle-)** — Wordle-inspired iOS game in Swift with custom 7-letter gameplay, input validation, and interactive feedback
+
+- **[Break Through Tech AI Studio – Accenture Contract Review](https://github.com/Break-Through-Tech/Accenture-1H-contract-review-challenge)** *(Fall 2026, team project)* — Developed an AI-powered contract review system using NLP and machine learning to identify legal clauses and support risk analysis. Contributed to data cleaning, preprocessing, and validation.
+
+- **[AI Search Lab](https://github.com/nganhavu237/AI_Search_Lab_Final)** *(team project)* — Implemented A*, BFS, and Dijkstra's algorithms to solve the 8-puzzle problem, with interactive puzzle-solving and algorithm comparison.
+
+- **[ChefMate Recipe App](https://github.com/safinathapa/recipe-app-ios)** — iOS recipe app in Swift/UIKit with browsing, filtering, and favorites, built on structured local data models.
+
+- **[TaskList](https://github.com/safinathapa/ios101-project7)** — Task management app in Swift with local persistence via UserDefaults + Codable, calendar view, and animated task completion states.
+
+- **[Wordle iOS App](https://github.com/safinathapa/ios101-project2-wordle-)** — Wordle-inspired iOS game in Swift with custom 7-letter gameplay, input validation, and interactive feedback.
 
 
 ## Contact
