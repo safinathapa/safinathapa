@@ -19,6 +19,7 @@ I'm a Computer Science student at Florida International University (Honors Colle
 ![My Skills](https://skillicons.dev/icons?i=python,java,js,swift,html,css,mysql,git,github,azure)
 
 
+
 ## Featured Projects
 
 - **[Break Through Tech AI Studio – Accenture Contract Review](https://github.com/Break-Through-Tech/Accenture-1H-contract-review-challenge)** *(Fall 2026, team project)* — Developed an AI-powered contract review system using NLP and machine learning to identify legal clauses and assess contract risks. Contributed to data preprocessing, NLP data preparation, rule-based risk scoring, clause validation, and testing.
@@ -27,9 +28,9 @@ I'm a Computer Science student at Florida International University (Honors Colle
 
 - **[ChefMate Recipe App](https://github.com/safinathapa/recipe-app-ios)** — iOS recipe app in Swift/UIKit with browsing, filtering, and favorites, built on structured local data models.
 
-- **[TaskList](https://github.com/safinathapa/ios101-project7)** — Task management app in Swift with local persistence via UserDefaults + Codable, calendar view, and animated task completion states.
+- **[TaskList](https://github.com/safinathapa/ios-task-manager)** — Task management app in Swift with local persistence via UserDefaults + Codable, calendar view, and animated task completion states.
 
-- **[Wordle iOS App](https://github.com/safinathapa/ios101-project2-wordle-)** — Wordle-inspired iOS game in Swift with custom 7-letter gameplay, input validation, and interactive feedback.
+- **[Wordle iOS App](https://github.com/safinathapa/wordle-ios-app)** — Wordle-inspired iOS game in Swift with custom 7-letter gameplay, input validation, and interactive feedback.
 
 
 ## Contact
