@@ -21,7 +21,7 @@ I'm a Computer Science student at Florida International University (Honors Colle
 
 ## Featured Projects
 
-- **[Break Through Tech AI Studio – Accenture Contract Review](https://github.com/Break-Through-Tech/Accenture-1H-contract-review-challenge)** *(Fall 2026, team project)* — Developed an AI-powered contract review system using NLP and machine learning to identify legal clauses and support risk analysis. Contributed to data cleaning, preprocessing, and validation.
+- **[Break Through Tech AI Studio – Accenture Contract Review](https://github.com/Break-Through-Tech/Accenture-1H-contract-review-challenge)** *(Fall 2026, team project)* — Developed an AI-powered contract review system using NLP and machine learning to identify legal clauses and assess contract risks. Contributed to data preprocessing, NLP data preparation, rule-based risk scoring, clause validation, and testing.
 
 - **[AI Search Lab](https://github.com/nganhavu237/AI_Search_Lab_Final)** *(team project)* — Implemented A*, BFS, and Dijkstra's algorithms to solve the 8-puzzle problem, with interactive puzzle-solving and algorithm comparison.
 
