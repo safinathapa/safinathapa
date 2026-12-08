@@ -13,9 +13,10 @@ I'm a Computer Science student at Florida International University (Honors Colle
 **Tools:** Git, GitHub, FastAPI, MySQL, Xcode, Jupyter Notebook, pandas, NumPy, scikit-learn
 **Cloud & Data:** Microsoft Azure, Azure SQL, Power BI, Power Automate
 
-### Most Used Languages
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=safinathapa&layout=compact&hide_border=true)
+### Tech Stack
+
+![My Skills](https://skillicons.dev/icons?i=python,java,js,swift,html,css,mysql,git,github,azure)
 
 
 ## Featured Projects
